@@ -1,0 +1,19 @@
+
+*encapsulation in java is a mechanism of wraping the data(variables) and code acting on data
+(methods)together as a single unit.
+
+*steps to achieve encapsulations
+1)Declare the variables of class as private.
+2)provide public setter and getter methods to modify and
+  view the variables value.
+
+*In encapsulation, the variables of a class will be hidden from other
+ classes,and can be accessed only through the methods of their current
+  class.This concept is known as Data Hidding
+
+*data hiding f.ex
+class Employee{
+
+     private int empId; // data hiding
+}
+

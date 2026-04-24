@@ -1,0 +1,19 @@
+What is casting in java?
+=> one type convert into another type.
+
+
+Narrowing vs Widening?
+
+Primitive data types
+
+Upcasting vs Downcasting?
+
+ ClassName reference = new ClassName();
+ reference type      =   Object type
+
+ Parent reference = new Parent()// Normal Type
+
+ Parent reference = new Child(); //Upcasting Natural casting OR implicit casting.
+
+ Child reference = new parent(); //Down casting
+(Down casting will work at compile time, but will fail at runtime)

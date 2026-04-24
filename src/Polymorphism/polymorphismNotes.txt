@@ -1,0 +1,8 @@
+1) What is Polymorphism in java ?
+=> Using 1 thing in many forms.
+=>It Allows the same method or object to behave differently based on the context.
+
+=> There are 2 types :
+ 1) Compile - time Polymorphism OR Static(binding)polymorphism ) OR Method Overloading.
+
+ 2) Runtime OR Dynamic binding OR Method Overriding.

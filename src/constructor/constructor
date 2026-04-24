@@ -1,0 +1,45 @@
+What is constructor in java?
+=>It is special type of method used for initializing an object of a class.
+
+
+Whenever we create an object of a class,it will occupy some heap memory.
+Object creation happens at runtime.
+We do not need to call constructor explicitly,it will get called  automatically when we create an object of class.
+//Constructor assigns defaults values to the variables of a class.// its wrong jvm provide default default value
+JVM by default provides you constructor in class even if you do not write any in class.
+When Developer writes a constructor then JVM will not provide you no-arg(Default) constructor in class.
+
+Types of constructor
+1)parameterized.
+2)No-argument constructor.
+
+Constructor Chaining
+1)Each line in any constructor is a call to super/parent class default constructor.
+JVM will add this line if developer does not add it.
+2)
+
+Super => Super or parent class
+this  => same or current class
+
+
+What happens during compile and runtime?
+
+
+
+Why we need constructor in java?
+=>To initialize an object of a class and initializing variables of class with default value.
+
+
+What is meaning initializing an object of a class?
+=>
+
+
+
+Default values for each primitive data types
+=>
+
+
+
+Difference between Constructor and Method?
+=>Name of constructor and Class must be same.
+=>Methods have return types, and we don't need return type for constructor.

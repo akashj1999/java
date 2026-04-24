@@ -1,0 +1,25 @@
+What is String class in java?
+=>String is nothing but sequence of chars.
+
+
+Why String class is considered as most commonly used class in java?
+=>
+
+
+In how many different ways we can create String class objects?
+1)Using new keyword
+2)Using String literals.
+
+
+What is immutablity?
+=>once we create an  object of string class, we can not modify  the object.
+if you try to modify that object, we will get a new object and orignal object remain as it is.
+
+
+what is mutablity?
+=>we can modify an existing object.
+
+immutablity vs final
+=>
+
+

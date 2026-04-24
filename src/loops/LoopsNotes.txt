@@ -1,0 +1,17 @@
+
+Types Of Loops
+1)for       => for each
+2)while
+3)Do-while
+
+Syntax of for loop
+
+for(initialization;  condition; increment/decrement){
+
+}
+
+initialization => starting point from where our loop execution starts.
+
+condition =>
+
+increment/decrement =>

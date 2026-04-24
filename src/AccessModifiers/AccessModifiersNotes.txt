@@ -1,0 +1,43 @@
+What is access modifiers?
+=> In java access modifiers control the visibility and accessibility of classes,method,variables.
+
+why we need access modifiers?
+=>
+
+
+Types of access modifiers?
+=>1)private =>  Whatever private is accessible only within the class.
+  2)default  => (No need to specify it)
+  3)protected
+  4)public
+
+Relationship
+1) IS-A
+2)HAS-A
+
+IS-A is relationship is achieved using inheritance.
+HAS-A  relationship is based upon usage.
+
+When we have two classes which does not share any parent/child relationship, then we can create object of 1class in
+another class and using that object we can access methods/variable that class.
+
+Note: When we are using 1 public class in another package we must first import that class.
+Note: We must know which access modifiers is used for class/variable/methods.
+
+class   => public & default (private & protected is for class. inner class we use it but outer class you don't use it)
+methods =>
+variables=>
+
+
+
+
+
+Nexon IS-A car(Child class IS-A parent)
+
+class car{
+    ApplyBreak(){}
+    StartEngine(){}
+}
+
+class Nexon extends car{
+}

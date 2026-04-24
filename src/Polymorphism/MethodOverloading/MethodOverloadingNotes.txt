@@ -1,0 +1,45 @@
+1) What is Method Overloading ?
+=> When we have same method name but different parameters in the same class.
+=> We want use same method name with different logic.
+=> Method overloading allows the same method name to perform different tasks by changing parameter list
+=> and resolved compile time.
+=>Method Overloading in java is known as compile-Time Polymorphism.
+
+2) why should we use it ?
+=>We should use method overloading because it makes the code more readable, reusable, and flexible.
+=>It allows the same method name to handle different types OR numbers of inputs, instead of creating
+   multiple confusing method names. this also helps achieve compile-time polymorphism.
+
+3)What is method signature?
+=> A method signature in java consists OR combination of the method name and the parameter lists(number, type , and order of parameters).
+   it uniquely identifies a method.
+   for ex.
+   //jhag
+   public void test (int a, string a){
+   }
+
+
+4) Different ways of method overloading in java OR 3 ways to achieve method overloading.
+=> 1) Changing the number of parameters.
+=> 2) Changing the datatypes of arguments.
+=> 3) changing the order of parameters of method.
+
+===============OR====================OR=================OR===============OR==================wording are different they are same.
+
+rules
+1)Same Method Name: Methods must have the same name.
+2) Different parameter list: Methods must have different parameter lists, differing in:
+   Number of parameters: Different quantities of parameters.
+   Types of parameters:  Parameters of varying data types.
+   Order of parameters:  Sequence of data types of parameters differing.
+3)Occurs within the same class: Method Overloading must occur within the same class.
+4)Return type : The Return type can be same or different. changing only the return type is not sufficient
+                for overloading.
+5)Access modifiers : Methods can have different access modifiers (e.g,public, private, protected).
+
+
+
+
+5)What is compile-time polymorphism ?
+=> Compile-time Polymorphism is when the method calls is resolved during compilation and it is achieved
+   through method overloading.

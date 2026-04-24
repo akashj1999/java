@@ -1,0 +1,76 @@
+
+What is encapsulation?
+=>Getting data in single unit
+=>wrapping a data in single unit which called as class
+=>
+
+
+How do we achieve it?
+=>making variables/data members private and to access those private data members we provide getter/setter methods
+
+
+Why we need it?
+
+
+
+
+What is exception handling and why it is required?
+
+
+exception trace stack
+
+reflection apis => 1 of the most powerful feature of java.
+
+Types
+
+try-catch
+fanally
+throw or throws
+
+try block => the code which might cause an exception should go into try block
+
+catch =>  We write code to handle the exception caused by try block.
+
+When we are using multiple catch blocks we need to follow some rules.
+i.e. first we should write catch blocks for sub-classes and then
+      it's parent classes. child to parent hierarchy
+
+exception whether it is checked or unchecked ,it will occur runtime only.
+
+when compiler forces devloper to handle exception at compile time,
+it is called as checked or compile time exception.
+
+stack => method stack
+
+divide 2 parameter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
